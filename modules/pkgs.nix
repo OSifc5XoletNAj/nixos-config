@@ -20,11 +20,20 @@
     bitwarden-desktop
     discord
     mpv
-    fastfetch
-    mullvad-vpn
-    ly
     tor-browser
+    fastfetch
+    jetbrains-mono
+    papirus-icon-theme
+    alacritty
+    simplex-chat-desktop
+    mullvad-vpn
+    eclipses.eclipse-java
+    brave-origin
+    kdePackages.isoimagewriter
+    gnupg
   ];
+
+  programs.nano.enable = false;
  
   environment.plasma6.excludePackages = with pkgs; [
     kdePackages.discover
@@ -32,5 +41,6 @@
     kdePackages.plasma-browser-integration
     kdePackages.qrca
     kdePackages.khelpcenter
+    kdePackages.konsole
   ];
 }

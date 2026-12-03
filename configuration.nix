@@ -16,6 +16,7 @@
       ./modules/services.nix
       ./modules/setting.nix
       ./modules/user.nix
+      ./modules/config/doas.nix
     ];
 
   boot.initrd.luks.devices."luks-f5f58324-c183-4b16-9486-4e1a09d5d43d".device = "/dev/disk/by-uuid/f5f58324-c183-4b16-9486-4e1a09d5d43d";
